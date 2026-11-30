@@ -10,7 +10,7 @@ team: "Aston Martin"
 team_id: aston_martin
 current:
   season: 2026
-  round: 21
+  round: 22
   position: 18
   points: 7
   wins: 0

@@ -10,12 +10,12 @@ team: "Audi"
 team_id: audi
 current:
   season: 2026
-  round: 21
+  round: 22
   position: 14
-  points: 14
+  points: 15
   wins: 0
 seasons:
-  - { season: 2026, position: "14", points: 14, wins: 0, team: "Audi" }
+  - { season: 2026, position: "14", points: 15, wins: 0, team: "Audi" }
   - { season: 2025, position: "19", points: 19, wins: 0, team: "Sauber" }
 teams:
   - { years: "2025", team: "Sauber" }

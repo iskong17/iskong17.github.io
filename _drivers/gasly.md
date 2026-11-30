@@ -10,7 +10,7 @@ team: "Alpine F1 Team"
 team_id: alpine
 current:
   season: 2026
-  round: 21
+  round: 22
   position: 10
   points: 52
   wins: 0
