@@ -10,7 +10,7 @@ team: "Haas F1 Team"
 team_id: haas
 current:
   season: 2026
-  round: 22
+  round: 23
   position: 21
   points: 1
   wins: 0

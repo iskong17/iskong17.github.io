@@ -66,15 +66,15 @@
   red_bull_position: 3
   red_bull_points: 451
 "2026":
-  final: false
-  round: 22
+  final: true
+  round: 23
   driver_champion: "Andrea Kimi Antonelli"
   driver_team: "Mercedes"
-  driver_points: 427
+  driver_points: 442
   constructor_champion: "Mercedes"
-  constructor_points: 709
+  constructor_points: 736
   max_position: 2
-  max_points: 316
-  max_wins: 4
+  max_points: 341
+  max_wins: 5
   red_bull_position: 3
-  red_bull_points: 456
+  red_bull_points: 485

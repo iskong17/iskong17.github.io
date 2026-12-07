@@ -10,7 +10,7 @@ team: "Audi"
 team_id: audi
 current:
   season: 2026
-  round: 22
+  round: 23
   position: 14
   points: 15
   wins: 0

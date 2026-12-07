@@ -10,7 +10,7 @@ team: "Red Bull"
 team_id: red_bull
 current:
   season: 2026
-  round: 22
+  round: 23
   position: 9
   points: 91
   wins: 0

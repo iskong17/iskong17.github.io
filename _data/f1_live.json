@@ -1,13 +1,13 @@
 {
  "season": "2026",
- "round": 22,
+ "round": 23,
  "drivers": [
   {
    "pos": "1",
    "id": "antonelli",
    "name": "Andrea Kimi Antonelli",
    "team": "Mercedes",
-   "points": 427.0,
+   "points": 442.0,
    "wins": 10
   },
   {
@@ -15,39 +15,39 @@
    "id": "max_verstappen",
    "name": "Max Verstappen",
    "team": "Red Bull",
-   "points": 316.0,
-   "wins": 4
+   "points": 341.0,
+   "wins": 5
   },
   {
    "pos": "3",
    "id": "russell",
    "name": "George Russell",
    "team": "Mercedes",
-   "points": 282.0,
+   "points": 294.0,
    "wins": 3
   },
   {
    "pos": "4",
-   "id": "hamilton",
-   "name": "Lewis Hamilton",
-   "team": "Ferrari",
-   "points": 275.0,
-   "wins": 1
-  },
-  {
-   "pos": "5",
    "id": "norris",
    "name": "Lando Norris",
    "team": "McLaren",
-   "points": 274.0,
+   "points": 284.0,
    "wins": 3
+  },
+  {
+   "pos": "5",
+   "id": "hamilton",
+   "name": "Lewis Hamilton",
+   "team": "Ferrari",
+   "points": 283.0,
+   "wins": 1
   },
   {
    "pos": "6",
    "id": "leclerc",
    "name": "Charles Leclerc",
    "team": "Ferrari",
-   "points": 256.0,
+   "points": 262.0,
    "wins": 1
   },
   {
@@ -55,7 +55,7 @@
    "id": "piastri",
    "name": "Oscar Piastri",
    "team": "McLaren",
-   "points": 182.0,
+   "points": 200.0,
    "wins": 0
   },
   {
@@ -63,7 +63,7 @@
    "id": "hadjar",
    "name": "Isack Hadjar",
    "team": "Red Bull",
-   "points": 126.0,
+   "points": 130.0,
    "wins": 0
   },
   {
@@ -79,7 +79,7 @@
    "id": "gasly",
    "name": "Pierre Gasly",
    "team": "Alpine F1 Team",
-   "points": 52.0,
+   "points": 54.0,
    "wins": 0
   },
   {
@@ -103,7 +103,7 @@
    "id": "bearman",
    "name": "Oliver Bearman",
    "team": "Haas F1 Team",
-   "points": 23.0,
+   "points": 24.0,
    "wins": 0
   },
   {
@@ -208,28 +208,28 @@
    "pos": "1",
    "id": "mercedes",
    "name": "Mercedes",
-   "points": 709.0,
+   "points": 736.0,
    "wins": 13
   },
   {
    "pos": "2",
    "id": "ferrari",
    "name": "Ferrari",
-   "points": 531.0,
+   "points": 545.0,
    "wins": 2
   },
   {
    "pos": "3",
    "id": "red_bull",
    "name": "Red Bull",
-   "points": 456.0,
-   "wins": 4
+   "points": 485.0,
+   "wins": 5
   },
   {
    "pos": "4",
    "id": "mclaren",
    "name": "McLaren",
-   "points": 456.0,
+   "points": 484.0,
    "wins": 3
   },
   {
@@ -243,14 +243,14 @@
    "pos": "6",
    "id": "alpine",
    "name": "Alpine F1 Team",
-   "points": 87.0,
+   "points": 89.0,
    "wins": 0
   },
   {
    "pos": "7",
    "id": "haas",
    "name": "Haas F1 Team",
-   "points": 31.0,
+   "points": 32.0,
    "wins": 0
   },
   {

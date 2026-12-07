@@ -10,12 +10,12 @@ team: "Mercedes"
 team_id: mercedes
 current:
   season: 2026
-  round: 22
+  round: 23
   position: 1
-  points: 427
+  points: 442
   wins: 10
 seasons:
-  - { season: 2026, position: "1", points: 427, wins: 10, team: "Mercedes" }
+  - { season: 2026, position: "1", points: 442, wins: 10, team: "Mercedes" }
   - { season: 2025, position: "7", points: 150, wins: 0, team: "Mercedes" }
 teams:
   - { years: "2025–2026", team: "Mercedes" }
