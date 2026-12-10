@@ -9,6 +9,8 @@
   venue_short: "CVPR 2026 Findings"
   date: "Mar. 2026"
   image: /images/apc.jpg
+  anim: true
+  anim_label: "Animation: a clean point cloud, an adversarial shift, and APC moving the points back with a counter-perturbation"
   status: published
   selected: false
   badges: []
@@ -40,6 +42,8 @@
   venue_short: "WACV 2027"
   date: "Oct. 2026 · Accepted"
   image: /images/sator.png
+  anim: true
+  anim_label: "Animation: a corrupted point cloud split into tokens, an adaptive threshold that prunes tokens, and routing to the lower-entropy prediction"
   status: published
   selected: true
   badges: [first-author]
