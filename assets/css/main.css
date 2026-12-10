@@ -1934,12 +1934,12 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
 .side-role { margin: 0; color: var(--text-2); }
 .side-role a { color: var(--text-2); }
 .side-email { margin: 10px 0 16px; font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
-.side-links { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 0 0 22px; }
-.side-links a { display: flex; align-items: center; gap: 6px; min-width: 0; padding: 6px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--text-2); font-size: 12.5px; font-weight: 500; transition: border-color .15s, color .15s, background .15s; }
+.side-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; margin: 0 0 22px; }
+.side-links a { display: flex; align-items: center; justify-content: center; gap: 4px; min-width: 0; padding: 5px 4px; border: 1px solid var(--line); border-radius: 999px; color: var(--text-2); font-size: 11.5px; font-weight: 500; transition: border-color .15s, color .15s, background .15s; }
 .side-links a:hover { text-decoration: none; border-color: var(--red); color: var(--red); }
 .side-links .icon { width: 14px; height: 14px; }
 .side-links span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.side-links .side-cv { grid-column: 1 / -1; justify-content: flex-start; border-radius: 10px; border-color: transparent; background: var(--red); color: var(--on-accent); font-weight: 600; }
+.side-links .side-cv { grid-column: 1 / -1; justify-content: flex-start; padding: 6px 10px; font-size: 12.5px; border-radius: 10px; border-color: transparent; background: var(--red); color: var(--on-accent); font-weight: 600; }
 .side-links .side-cv:hover { color: var(--on-accent); border-color: transparent; opacity: .9; }
 .side-links .side-cv small { margin-left: auto; font-family: var(--font-mono); font-size: 10.5px; font-weight: 400; opacity: .85; }
 .side-nav { display: flex; flex-direction: column; gap: 1px; margin: 0 0 18px; padding-top: 14px; border-top: 1px solid var(--line); }
