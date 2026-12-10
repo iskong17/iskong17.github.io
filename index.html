@@ -74,8 +74,12 @@ sidebar: true
     <ol class="pub-list" id="pub-list">
       {%- for p in pubs %}
       <li class="pub" id="pub-{{ p.id }}" data-status="{{ p.status }}">
-        <div class="pub-thumb">
+        <div class="pub-thumb{% if p.anim %} has-anim{% endif %}">
+          {%- if p.anim %}
+          <div class="pub-anim" data-anim="{{ p.id }}" role="img" aria-label="{{ p.anim_label | default: p.title }}"><img src="{{ p.image | relative_url }}" alt=""></div>
+          {%- else %}
           <img src="{{ p.image | relative_url }}" alt="{{ p.title | split: ':' | first }}" {% if p.status != 'preprint' %}data-zoom{% endif %}>
+          {%- endif %}
         </div>
         <div class="pub-body">
           <h3 class="pub-title">{{ p.title }}</h3>
@@ -275,3 +279,11 @@ sidebar: true
     </div>
   </div>
 </section>
+
+{%- assign anims = pubs | where_exp: "p", "p.anim" %}
+{%- if anims.size > 0 %}
+<script defer src="{{ '/assets/js/pub-anim.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+{%- for p in anims %}
+<script defer src="{{ '/assets/js/pub-anim/' | append: p.id | append: '.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+{%- endfor %}
+{%- endif %}
