@@ -10,6 +10,16 @@
     });
   });
 
+  // Research direction: start the step animation when it scrolls into view
+  var dir = document.querySelector('.direction');
+  if (dir) {
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es, obs) {
+        es.forEach(function (e) { if (e.isIntersecting) { dir.classList.add('is-live'); obs.disconnect(); } });
+      }, { threshold: 0.3 }).observe(dir);
+    } else dir.classList.add('is-live');
+  }
+
   // Home sidebar: mark the section in view. Short sections at the bottom (Off the Track) can never
   // reach the middle of the screen, so a click marks its link directly and the page bottom marks the last one.
   var sideLinks = document.querySelectorAll('.side .side-nav a[href^="#"]');

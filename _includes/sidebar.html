@@ -7,12 +7,12 @@
   </a>
   <p class="side-role">Undergraduate Researcher<br><a href="https://sia.uos.ac.kr/home" target="_blank" rel="noopener">Speech &amp; Interactive AI Lab</a><br>University of Seoul</p>
   <p class="side-email">{{ site.social.email | replace: '@', ' (at) ' }}</p>
-  <ul class="side-links">
-    <li><a href="{{ site.social.scholar }}" target="_blank" rel="noopener">{% include icon.html name="scholar" %}<span>Google Scholar</span><i>↗</i></a></li>
-    <li><a href="{{ site.social.cv | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="cv" %}<span>CV</span><small>Updated {{ site.social.cv | split: '_CV_' | last | split: '.' | first | replace: '_', '/' }}</small></a></li>
-    <li><a href="{{ site.social.github }}" target="_blank" rel="noopener">{% include icon.html name="github" %}<span>GitHub</span><i>↗</i></a></li>
-    <li><a href="{{ site.social.linkedin }}" target="_blank" rel="noopener">{% include icon.html name="linkedin" %}<span>LinkedIn</span><i>↗</i></a></li>
-  </ul>
+  <div class="side-links">
+    <a class="side-cv" href="{{ site.social.cv | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="cv" %}<span>CV</span><small>{{ site.social.cv_updated | date: "%b %-d, %Y" }}</small></a>
+    <a href="{{ site.social.scholar }}" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">{% include icon.html name="scholar" %}<span>Scholar</span></a>
+    <a href="{{ site.social.github }}" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">{% include icon.html name="github" %}<span>GitHub</span></a>
+    <a href="{{ site.social.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">{% include icon.html name="linkedin" %}<span>LinkedIn</span></a>
+  </div>
   <nav class="side-nav" aria-label="Sections">
     {%- assign pre = '' %}{% unless on_home %}{% assign pre = home %}{% endunless %}
     <a href="{{ pre }}#about">About Me</a>

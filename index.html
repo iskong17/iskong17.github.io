@@ -16,7 +16,7 @@ sidebar: true
           Hello! I am an Undergraduate Researcher in the <a href="https://sia.uos.ac.kr/home" target="_blank" rel="noopener">Speech &amp; Interactive AI Laboratory (SIA)</a> at <a href="https://www.uos.ac.kr/" target="_blank" rel="noopener">University of Seoul (UOS)</a>, advised by Prof. Heeseung Kim. I am also a senior undergraduate student at UOS, double-majoring in GeoInformatics and Artificial Intelligence (expected graduation: Aug. 2027). Previously, I worked as an Undergraduate Research Student in the <a href="https://siit.kaist.ac.kr/" target="_blank" rel="noopener">Statistical Inference and Information Theory Lab (SIIT)</a> at KAIST (advised by Prof. Junmo Kim) and the <a href="https://rcv.uos.ac.kr/" target="_blank" rel="noopener">Robotics and Computer Vision Lab (RCV)</a> at UOS (advised by Prof. Jiyoung Jung).
         </p>
         <p>
-          I am interested in making <b>AI systems trustworthy in real-world applications</b>. My research began with <b>adversarial defense for 3D point clouds</b>. Seeing adversarial attacks as only one of many threats a model faces in practice, I broadened my focus to <b>test-time adaptation (TTA)</b> under distribution shifts caused by sensor noise and environmental changes. Since this loss of reliability is not unique to 3D point clouds, I then turned to other modalities, and I currently study <b>hallucination mitigation</b> in large vision-language models (LVLMs) and audio-visual LLMs (AV-LLMs). Going forward, I aim to extend this line of research to <b>omni-modal models</b>, <b>vision-language-action (VLA) models</b>, and <b>physical AI</b>.
+          I am interested in making <b>AI systems trustworthy in real-world applications</b>. Toward this goal, I have explored <b>test-time adaptation (TTA)</b> for 3D point clouds and, most recently, automatic speech recognition (ASR), <b>hallucination mitigation</b> for audio-visual LLMs, and <b>adversarial defense</b> against adversarial attacks on 3D point clouds. My goal is to extend TTA to more diverse domains such as <b>medical/healthcare AI</b>, <b>physical AI</b>, and <b>industrial AI</b>.
         </p>
         <p>
           Outside the lab, I am a Formula 1 fan who follows <b>Max Verstappen</b> and <b>Oracle Red Bull Racing</b>, and I keep Formula 1 race reports on my <a href="{{ '/blog/#race' | relative_url }}">blog</a>.
@@ -83,16 +83,20 @@ sidebar: true
         </div>
         <div class="pub-body">
           <h3 class="pub-title">{{ p.title }}</h3>
-          <p class="pub-authors">{{ p.authors }}</p>
-          <p class="pub-venue"><i>{{ p.venue }}</i>{% if p.date %}<span>{{ p.date }}</span>{% endif %}</p>
-          <div class="pub-meta">
+          <div class="pub-tags">
             <span class="badge badge-venue">{{ p.venue_short }}</span>
             {%- if p.badges contains 'oral' %}<span class="badge badge-oral">Oral</span>{% endif %}
             {%- if p.badges contains 'first-author' %}<span class="badge badge-lead">1st Author</span>{% endif %}
+          </div>
+          <p class="pub-authors">{{ p.authors }}</p>
+          <p class="pub-venue"><i>{{ p.venue }}</i>{% if p.date %}<span>{{ p.date }}</span>{% endif %}</p>
+          {%- if p.links.size > 0 %}
+          <div class="pub-meta">
             {%- for l in p.links %}
             <a href="{{ l.url | relative_url }}"{% if l.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a>
             {%- endfor %}
           </div>
+          {%- endif %}
         </div>
       </li>
       {%- endfor %}
