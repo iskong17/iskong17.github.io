@@ -10,24 +10,31 @@
     });
   });
 
-  // Home sidebar: mark the section in view
-  var sideLinks = document.querySelectorAll('.home-side .side-nav a[href^="#"]');
-  if (sideLinks.length && 'IntersectionObserver' in window) {
+  // Home sidebar: mark the section in view. Short sections at the bottom (Off the Track) can never
+  // reach the middle of the screen, so a click marks its link directly and the page bottom marks the last one.
+  var sideLinks = document.querySelectorAll('.side .side-nav a[href^="#"]');
+  if (sideLinks.length) {
     var mark = function (id) {
       sideLinks.forEach(function (a) { a.classList.toggle('is-active', a.getAttribute('href') === '#' + id); });
     };
-    var seen = {};
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { seen[e.target.id] = e.isIntersecting; });
-      for (var k = 0; k < sideLinks.length; k++) {
-        var id = sideLinks[k].getAttribute('href').slice(1);
-        if (seen[id]) { mark(id); break; }
-      }
-    }, { rootMargin: '-20% 0px -60% 0px' });
+    var pinned = 0;
+    sideLinks.forEach(function (a) {
+      a.addEventListener('click', function () { mark(a.getAttribute('href').slice(1)); pinned = Date.now(); });
+    });
+    var targets = [];
     sideLinks.forEach(function (a) {
       var el = document.getElementById(a.getAttribute('href').slice(1));
-      if (el) io.observe(el);
+      if (el) targets.push(el);
     });
+    var update = function () {
+      if (Date.now() - pinned < 900) return;
+      var line = window.innerHeight * 0.3, current = targets[0];
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = targets[targets.length - 1];
+      else targets.forEach(function (el) { if (el.getBoundingClientRect().top <= line) current = el; });
+      if (current) mark(current.id);
+    };
+    window.addEventListener('scroll', update, { passive: true });
+    update();
   }
 
   // Generic tab filter: buttons with data-filter inside `tabs`, items inside `list`.

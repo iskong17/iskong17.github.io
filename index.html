@@ -2,48 +2,16 @@
 layout: default
 title: Inseok Kong
 body_class: page-home
+sidebar: true
 ---
 {%- assign pubs = site.data.publications -%}
 {%- assign reviews = site.posts | where: "category", "race" -%}
-
-<div class="home">
-<aside class="home-side">
-  <img class="side-photo" src="{{ '/images/profile.png' | relative_url }}" alt="Inseok Kong">
-  <h1 class="side-name">Inseok Kong</h1>
-  <p class="side-role">Undergraduate Researcher<br><a href="https://sia.uos.ac.kr/home" target="_blank" rel="noopener">Speech &amp; Interactive AI Lab</a><br>University of Seoul</p>
-  <p class="side-email">{{ site.social.email | replace: '@', ' (at) ' }}</p>
-  <ul class="side-links">
-    <li><a href="{{ site.social.scholar }}" target="_blank" rel="noopener">{% include icon.html name="scholar" %}<span>Google Scholar</span><i>↗</i></a></li>
-    <li><a href="{{ site.social.cv | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="cv" %}<span>CV</span><small>Updated {{ site.social.cv | split: '_CV_' | last | split: '.' | first | replace: '_', '/' }}</small></a></li>
-    <li><a href="{{ site.social.github }}" target="_blank" rel="noopener">{% include icon.html name="github" %}<span>GitHub</span><i>↗</i></a></li>
-    <li><a href="{{ site.social.linkedin }}" target="_blank" rel="noopener">{% include icon.html name="linkedin" %}<span>LinkedIn</span><i>↗</i></a></li>
-  </ul>
-  <nav class="side-nav" aria-label="Sections">
-    <a href="#about" class="is-active">About Me</a>
-    <a href="#news">News</a>
-    <a href="#publications">Publications</a>
-    <a href="#career">Background</a>
-    <a href="#projects">Projects</a>
-    <a href="#f1">Off the Track</a>
-  </nav>
-  <nav class="side-nav side-nav-site" aria-label="Site">
-    <a href="{{ '/blog/' | relative_url }}">Blog</a>
-    <a href="{{ '/blog/schedule/' | relative_url }}">Schedule</a>
-  </nav>
-  <button class="theme-toggle side-theme" type="button" aria-label="Toggle dark mode">
-    <span class="theme-icon theme-icon-sun">{% include icon.html name="sun" %}</span>
-    <span class="theme-icon theme-icon-moon">{% include icon.html name="moon" %}</span>
-  </button>
-</aside>
-<div class="home-main">
 
 <!-- About -->
 <section class="section" id="about">
   <div class="container">
     {% include section-head.html title="About Me" %}
-    <p class="about-note">Planning to pursue a <b>Master's degree in Fall 2027</b>. I'm open to research collaborations on trustworthy multimodal AI, VLA models, and physical AI, so feel free to <a href="mailto:{{ site.social.email }}">drop me an email</a>!</p>
-    <div class="about-grid">
-      <div class="prose">
+    <div class="prose">
         <p>
           Hello! I am an Undergraduate Researcher in the <a href="https://sia.uos.ac.kr/home" target="_blank" rel="noopener">Speech &amp; Interactive AI Laboratory (SIA)</a> at <a href="https://www.uos.ac.kr/" target="_blank" rel="noopener">University of Seoul (UOS)</a>, advised by Prof. Heeseung Kim. I am also a senior undergraduate student at UOS, double-majoring in GeoInformatics and Artificial Intelligence (expected graduation: Aug. 2027). Previously, I worked as an Undergraduate Research Student in the <a href="https://siit.kaist.ac.kr/" target="_blank" rel="noopener">Statistical Inference and Information Theory Lab (SIIT)</a> at KAIST (advised by Prof. Junmo Kim) and the <a href="https://rcv.uos.ac.kr/" target="_blank" rel="noopener">Robotics and Computer Vision Lab (RCV)</a> at UOS (advised by Prof. Jiyoung Jung).
         </p>
@@ -53,32 +21,47 @@ body_class: page-home
         <p>
           Outside the lab, I am a Formula 1 fan who follows <b>Max Verstappen</b> and <b>Oracle Red Bull Racing</b>, and I keep Formula 1 race reports on my <a href="{{ '/blog/#race' | relative_url }}">blog</a>.
         </p>
-      </div>
-      <div class="focus">
-        <div class="focus-title">Research Focus</div>
-        <ul>
-          <li class="is-now"><span>AV-LLM hallucination mitigation</span><em>Now · SIA</em></li>
-          <li><span>LVLM hallucination &amp; uncertainty calibration</span><em>2026 · SIIT</em></li>
-          <li><span>3D point cloud test-time adaptation</span><em>2025–26 · RCV</em></li>
-          <li><span>Adversarial defense for 3D point clouds</span><em>2025–26 · RCV</em></li>
-          <li><span>Omni-modal, VLA models &amp; physical AI</span><em>Next</em></li>
-        </ul>
-      </div>
     </div>
   </div>
 </section>
 
-<!-- News -->
-<section class="section" id="news">
+<!-- Research direction -->
+<section class="section" id="direction">
   <div class="container">
-    {% include section-head.html title="News" %}
-    <ol class="news">
-      {%- for item in site.data.news %}
-      <li class="news-item{% if forloop.first %} is-latest{% endif %}">
-        <time>{{ item.date }}</time>
-        <p>{% if forloop.first %}<span class="badge badge-new">New</span> {% endif %}{{ item.text }}</p>
+    {% include section-head.html title="Research Direction" %}
+    <p class="direction-lead">Making models trustworthy where they meet the real world, one source of failure at a time:</p>
+    <ol class="direction">
+      <li class="dir-step">
+        <span class="dir-num">01</span>
+        <b>Adversarial Defense</b>
+        <em>3D point clouds</em>
+        <p>Can a 3D recognizer stay correct when its input points are deliberately perturbed?</p>
+        <a href="#pub-apc">→ APC</a>
       </li>
-      {%- endfor %}
+      <li class="dir-step">
+        <span class="dir-num">02</span>
+        <b>Test-Time Adaptation</b>
+        <em>3D point clouds</em>
+        <p>Can it adapt on the fly when sensor noise and new environments shift the data?</p>
+        <a href="#pub-mamvi">→ MAMVI</a> <a href="#pub-sator">· SATOR</a>
+      </li>
+      <li class="dir-step">
+        <span class="dir-num">03</span>
+        <b>Hallucination Mitigation</b>
+        <em>Audio-visual LLMs</em>
+        <p>Do multimodal LLMs stay faithful to what they actually see and hear?</p>
+        <a href="#pub-aeao">→ AEAO</a>
+      </li>
+      <li class="dir-step is-future">
+        <span class="dir-num">Next</span>
+        <b>Future Work</b>
+        <em>Beyond vision</em>
+        <ul>
+          <li>ASR test-time adaptation</li>
+          <li>Physical AI test-time adaptation</li>
+          <li>Medical test-time adaptation</li>
+        </ul>
+      </li>
     </ol>
   </div>
 </section>
@@ -86,18 +69,11 @@ body_class: page-home
 <!-- Publications -->
 <section class="section" id="publications">
   <div class="container">
-    <div class="section-head-row">
-      {% include section-head.html title="Publications" %}
-      <div class="session-tabs" role="tablist" aria-label="Filter publications">
-        <button type="button" class="session-tab is-active" data-filter="selected">Selected</button>
-        <button type="button" class="session-tab" data-filter="preprint">Preprint</button>
-        <button type="button" class="session-tab" data-filter="full">Full</button>
-      </div>
-    </div>
+    {% include section-head.html title="Publications" %}
 
     <ol class="pub-list" id="pub-list">
       {%- for p in pubs %}
-      <li class="pub" data-selected="{{ p.selected }}" data-status="{{ p.status }}">
+      <li class="pub" id="pub-{{ p.id }}" data-status="{{ p.status }}">
         <div class="pub-thumb">
           <img src="{{ p.image | relative_url }}" alt="{{ p.title | split: ':' | first }}" {% if p.status != 'preprint' %}data-zoom{% endif %}>
         </div>
@@ -114,6 +90,21 @@ body_class: page-home
             {%- endfor %}
           </div>
         </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<!-- News -->
+<section class="section" id="news">
+  <div class="container">
+    {% include section-head.html title="News" %}
+    <ol class="news">
+      {%- for item in site.data.news %}
+      <li class="news-item{% if forloop.first %} is-latest{% endif %}">
+        <time>{{ item.date }}</time>
+        <p>{% if forloop.first %}<span class="badge badge-new">New</span> {% endif %}{{ item.text }}</p>
       </li>
       {%- endfor %}
     </ol>
@@ -284,6 +275,3 @@ body_class: page-home
     </div>
   </div>
 </section>
-
-</div>
-</div>

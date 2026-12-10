@@ -3,11 +3,20 @@
 <head>
   {% include head.html %}
 </head>
-<body class="{{ page.body_class }}">
+<body class="{{ page.body_class }}{% if page.sidebar %} has-side{% endif %}">
+  {%- if page.sidebar %}
+  <div class="side-layout">
+    {% include sidebar.html %}
+    <main class="side-main">
+      {{ content }}
+    </main>
+  </div>
+  {%- else %}
   {% include nav.html %}
   <main>
     {{ content }}
   </main>
+  {%- endif %}
   {% include footer.html %}
 
   <div class="lightbox" id="lightbox" aria-hidden="true">

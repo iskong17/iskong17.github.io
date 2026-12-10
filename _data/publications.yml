@@ -1,7 +1,39 @@
-# Display order = list order. Keep under-review papers at the bottom.
+# Display order = list order: newest first (papers under review at the top).
 # status: published | preprint
-# selected: true shows the paper under the "Selected" tab (first-author papers).
 # badges: first-author, oral
+
+- id: aeao
+  title: "AEAO: Question-Adaptive Attention Budgets for Mitigating Cross-Modal Hallucinations in Audio-Visual Large Language Models"
+  authors: "<b>Inseok Kong</b>, Heeseung Kim"
+  venue: "Under Review"
+  venue_short: "Under Review"
+  image: /images/under_review.svg
+  status: preprint
+  selected: false
+  badges: [first-author]
+  links: []
+
+- id: continual-tta
+  title: "Class Topology Survives Corruption: Prior, Monitor, and Repair for 3D Continual Test-Time Adaptation"
+  authors: "Geunyoung Jung, <b>Inseok Kong</b>, Jiyoung Jung"
+  venue: "Under Review"
+  venue_short: "Under Review"
+  image: /images/under_review.svg
+  status: preprint
+  selected: false
+  badges: []
+  links: []
+
+- id: vlm-tta
+  title: "Mitigating Feature Collapse for Test-Time Adaptation of 3D VLMs via Distribution-Guided Regularization"
+  authors: "Geunyoung Jung, <b>Inseok Kong</b>, Jiyoung Jung"
+  venue: "Under Review"
+  venue_short: "Under Review"
+  image: /images/under_review.svg
+  status: preprint
+  selected: false
+  badges: []
+  links: []
 
 - id: sator
   title: "SATOR: Backpropagation-Free 3D Test-Time Adaptation via Sample-Adaptive Token Routing"
@@ -46,36 +78,3 @@
   links:
     - { label: Paper, url: "https://arxiv.org/abs/2604.15708" }
     - { label: Code, url: "https://github.com/gyjung975/APC" }
-
-- id: vlm-tta
-  title: "Mitigating Feature Collapse for Test-Time Adaptation of 3D VLMs via Distribution-Guided Regularization"
-  authors: "Geunyoung Jung, <b>Inseok Kong</b>, Jiyoung Jung"
-  venue: "Under Review"
-  venue_short: "Under Review"
-  image: /images/under_review.svg
-  status: preprint
-  selected: false
-  badges: []
-  links: []
-
-- id: continual-tta
-  title: "Class Topology Survives Corruption: Prior, Monitor, and Repair for 3D Continual Test-Time Adaptation"
-  authors: "Geunyoung Jung, <b>Inseok Kong</b>, Jiyoung Jung"
-  venue: "Under Review"
-  venue_short: "Under Review"
-  image: /images/under_review.svg
-  status: preprint
-  selected: false
-  badges: []
-  links: []
-
-- id: aeao
-  title: "AEAO: Question-Adaptive Attention Budgets for Mitigating Cross-Modal Hallucinations in Audio-Visual Large Language Models"
-  authors: "<b>Inseok Kong</b>, Heeseung Kim"
-  venue: "Under Review"
-  venue_short: "Under Review"
-  image: /images/under_review.svg
-  status: preprint
-  selected: false
-  badges: [first-author]
-  links: []
