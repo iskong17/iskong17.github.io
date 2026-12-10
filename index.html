@@ -29,38 +29,39 @@ sidebar: true
 <section class="section" id="direction">
   <div class="container">
     {% include section-head.html title="Research Direction" %}
-    <p class="direction-lead">Making models trustworthy where they meet the real world, one source of failure at a time:</p>
+    <p class="direction-lead">Making AI systems trustworthy where they meet the real world, one source of failure at a time.</p>
     <ol class="direction">
-      <li class="dir-step">
-        <span class="dir-num">01</span>
-        <b>Adversarial Defense</b>
-        <em>3D point clouds</em>
-        <p>Can a 3D recognizer stay correct when its input points are deliberately perturbed?</p>
-        <a href="#pub-apc">→ APC</a>
+      <li class="dir-row st-adv">
+        <div class="dir-fig"><div class="pub-anim" data-anim="dir-adv" role="img" aria-label="Animation: a few shifted points flip a 3D classifier's label, and a defense moves them back"></div></div>
+        <div class="dir-text">
+          <span class="dir-num">01 <i>RCV · 2025–26</i></span>
+          <h3>Adversarial Defense <em>3D point clouds</em></h3>
+          <p>A handful of deliberately shifted points can flip a 3D classifier's prediction. <a href="#pub-apc">APC</a> learns a lightweight counter-perturbation that moves attacked points back toward the clean surface before the classifier sees them.</p>
+        </div>
       </li>
-      <li class="dir-step">
-        <span class="dir-num">02</span>
-        <b>Test-Time Adaptation</b>
-        <em>3D point clouds</em>
-        <p>Can it adapt on the fly when sensor noise and new environments shift the data?</p>
-        <a href="#pub-mamvi">→ MAMVI</a> <a href="#pub-sator">· SATOR</a>
+      <li class="dir-row st-tta">
+        <div class="dir-fig"><div class="pub-anim" data-anim="dir-tta" role="img" aria-label="Animation: test data drifts, a frozen model's accuracy falls and an adapting model recovers"></div></div>
+        <div class="dir-text">
+          <span class="dir-num">02 <i>RCV · 2025–26</i></span>
+          <h3>Test-Time Adaptation <em>3D point clouds</em></h3>
+          <p>Attacks are only one threat a deployed model meets: sensor noise, occlusion and new environments shift the data too. I adapt pretrained 3D models on the unlabeled test data itself. <a href="#pub-mamvi">MAMVI</a> reaches one consensus over masked views and adapts with a single backward pass, and <a href="#pub-sator">SATOR</a> adapts with no backpropagation at all by routing each sample through its original or pruned tokens.</p>
+        </div>
       </li>
-      <li class="dir-step">
-        <span class="dir-num">03</span>
-        <b>Hallucination Mitigation</b>
-        <em>Audio-visual LLMs</em>
-        <p>Do multimodal LLMs stay faithful to what they actually see and hear?</p>
-        <a href="#pub-aeao">→ AEAO</a>
+      <li class="dir-row st-hal">
+        <div class="dir-fig"><div class="pub-anim" data-anim="dir-hal" role="img" aria-label="Animation: a multimodal model names something that is not in the scene, then re-weights attention toward the evidence"></div></div>
+        <div class="dir-text">
+          <span class="dir-num">03 <i>SIIT · SIA · 2026–</i></span>
+          <h3>Hallucination Mitigation <em>LVLMs &amp; audio-visual LLMs</em></h3>
+          <p>The same loss of reliability shows up in multimodal LLMs, which describe objects or sounds that are not there. I studied object hallucination and calibration in LVLMs at KAIST, and now work on audio-visual LLMs at SIA, where <a href="#pub-aeao">AEAO</a> sets question-adaptive attention budgets to curb cross-modal hallucinations.</p>
+        </div>
       </li>
-      <li class="dir-step is-future">
-        <span class="dir-num">Next</span>
-        <b>Future Work</b>
-        <em>Beyond vision</em>
-        <ul>
-          <li>ASR test-time adaptation</li>
-          <li>Physical AI test-time adaptation</li>
-          <li>Medical test-time adaptation</li>
-        </ul>
+      <li class="dir-row st-next is-future">
+        <div class="dir-fig"><div class="pub-anim" data-anim="dir-next" role="img" aria-label="Animation: speech, robot and medical data shift, and test-time adaptation follows them"></div></div>
+        <div class="dir-text">
+          <span class="dir-num">Next</span>
+          <h3>Test-Time Adaptation, Beyond Vision <em>ASR · physical AI · medical</em></h3>
+          <p>Adaptation should follow the model wherever its data shifts: speech recognition, where noise, accents and microphones change from one utterance to the next; physical AI, where robots meet scenes they were never trained on; and medical imaging, where scanners and hospitals differ.</p>
+        </div>
       </li>
     </ol>
   </div>
@@ -285,9 +286,11 @@ sidebar: true
 </section>
 
 {%- assign anims = pubs | where_exp: "p", "p.anim" %}
-{%- if anims.size > 0 %}
 <script defer src="{{ '/assets/js/pub-anim.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 {%- for p in anims %}
 <script defer src="{{ '/assets/js/pub-anim/' | append: p.id | append: '.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 {%- endfor %}
-{%- endif %}
+{%- assign dir_figs = "dir-adv,dir-tta,dir-hal,dir-next" | split: "," %}
+{%- for d in dir_figs %}
+<script defer src="{{ '/assets/js/pub-anim/' | append: d | append: '.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+{%- endfor %}
