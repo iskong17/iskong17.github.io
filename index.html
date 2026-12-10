@@ -6,37 +6,42 @@ body_class: page-home
 {%- assign pubs = site.data.publications -%}
 {%- assign reviews = site.posts | where: "category", "race" -%}
 
-<!-- Hero -->
-<section class="hero" id="about">
-  <div class="hero-bg" aria-hidden="true">
-    <div class="hero-slash"></div>
-  </div>
-  <div class="container hero-inner">
-    <div class="hero-text">
-      <p class="eyebrow">Undergraduate Researcher · University of Seoul</p>
-      <h1 class="hero-name">Inseok Kong</h1>
-      <p class="hero-tagline">
-        Planning to pursue a <b>Master's degree in Fall 2027</b>. I'm open to research collaborations on trustworthy multimodal AI,
-        VLA models, and physical AI, so feel free to <a href="mailto:{{ site.social.email }}">drop me an email</a>!
-      </p>
-      <div class="hero-links">
-        <a class="btn btn-primary" href="{{ site.social.cv | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="cv" %}CV</a>
-        <a class="btn" href="mailto:{{ site.social.email }}">{% include icon.html name="email" %}Email</a>
-        <a class="btn" href="{{ site.social.scholar }}" target="_blank" rel="noopener">{% include icon.html name="scholar" %}Scholar</a>
-        <a class="btn" href="{{ site.social.github }}" target="_blank" rel="noopener">{% include icon.html name="github" %}GitHub</a>
-        <a class="btn" href="{{ site.social.linkedin }}" target="_blank" rel="noopener">{% include icon.html name="linkedin" %}LinkedIn</a>
-      </div>
-    </div>
-    <div class="profile-photo">
-      <img src="{{ '/images/profile.png' | relative_url }}" alt="Inseok Kong">
-    </div>
-  </div>
-</section>
+<div class="home">
+<aside class="home-side">
+  <img class="side-photo" src="{{ '/images/profile.png' | relative_url }}" alt="Inseok Kong">
+  <h1 class="side-name">Inseok Kong</h1>
+  <p class="side-role">Undergraduate Researcher<br><a href="https://sia.uos.ac.kr/home" target="_blank" rel="noopener">Speech &amp; Interactive AI Lab</a><br>University of Seoul</p>
+  <p class="side-email">{{ site.social.email | replace: '@', ' (at) ' }}</p>
+  <ul class="side-links">
+    <li><a href="{{ site.social.scholar }}" target="_blank" rel="noopener">{% include icon.html name="scholar" %}<span>Google Scholar</span><i>↗</i></a></li>
+    <li><a href="{{ site.social.cv | relative_url }}" target="_blank" rel="noopener">{% include icon.html name="cv" %}<span>CV</span><small>Updated {{ site.social.cv | split: '_CV_' | last | split: '.' | first | replace: '_', '/' }}</small></a></li>
+    <li><a href="{{ site.social.github }}" target="_blank" rel="noopener">{% include icon.html name="github" %}<span>GitHub</span><i>↗</i></a></li>
+    <li><a href="{{ site.social.linkedin }}" target="_blank" rel="noopener">{% include icon.html name="linkedin" %}<span>LinkedIn</span><i>↗</i></a></li>
+  </ul>
+  <nav class="side-nav" aria-label="Sections">
+    <a href="#about" class="is-active">About Me</a>
+    <a href="#news">News</a>
+    <a href="#publications">Publications</a>
+    <a href="#career">Background</a>
+    <a href="#projects">Projects</a>
+    <a href="#f1">Off the Track</a>
+  </nav>
+  <nav class="side-nav side-nav-site" aria-label="Site">
+    <a href="{{ '/blog/' | relative_url }}">Blog</a>
+    <a href="{{ '/blog/schedule/' | relative_url }}">Schedule</a>
+  </nav>
+  <button class="theme-toggle side-theme" type="button" aria-label="Toggle dark mode">
+    <span class="theme-icon theme-icon-sun">{% include icon.html name="sun" %}</span>
+    <span class="theme-icon theme-icon-moon">{% include icon.html name="moon" %}</span>
+  </button>
+</aside>
+<div class="home-main">
 
 <!-- About -->
-<section class="section">
+<section class="section" id="about">
   <div class="container">
-    {% include section-head.html title="About" %}
+    {% include section-head.html title="About Me" %}
+    <p class="about-note">Planning to pursue a <b>Master's degree in Fall 2027</b>. I'm open to research collaborations on trustworthy multimodal AI, VLA models, and physical AI, so feel free to <a href="mailto:{{ site.social.email }}">drop me an email</a>!</p>
     <div class="about-grid">
       <div class="prose">
         <p>
@@ -97,21 +102,17 @@ body_class: page-home
           <img src="{{ p.image | relative_url }}" alt="{{ p.title | split: ':' | first }}" {% if p.status != 'preprint' %}data-zoom{% endif %}>
         </div>
         <div class="pub-body">
-          <div class="pub-badges">
-            <span class="badge badge-venue">{{ p.venue_short }}</span>
-            {%- if p.badges contains 'oral' %}<span class="badge badge-oral">Oral</span>{% endif %}
-            {%- if p.badges contains 'first-author' %}<span class="badge badge-lead">1st Author</span>{% endif %}
-          </div>
           <h3 class="pub-title">{{ p.title }}</h3>
           <p class="pub-authors">{{ p.authors }}</p>
           <p class="pub-venue"><i>{{ p.venue }}</i>{% if p.date %}<span>{{ p.date }}</span>{% endif %}</p>
-          {%- if p.links.size > 0 %}
-          <div class="pub-links">
+          <div class="pub-meta">
+            <span class="badge badge-venue">{{ p.venue_short }}</span>
+            {%- if p.badges contains 'oral' %}<span class="badge badge-oral">Oral</span>{% endif %}
+            {%- if p.badges contains 'first-author' %}<span class="badge badge-lead">1st Author</span>{% endif %}
             {%- for l in p.links %}
             <a href="{{ l.url | relative_url }}"{% if l.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a>
             {%- endfor %}
           </div>
-          {%- endif %}
         </div>
       </li>
       {%- endfor %}
@@ -208,7 +209,7 @@ body_class: page-home
 </section>
 
 <!-- Projects -->
-<section class="section">
+<section class="section" id="projects">
   <div class="container">
     {% include section-head.html title="Projects" %}
     <div class="projects">
@@ -283,3 +284,6 @@ body_class: page-home
     </div>
   </div>
 </section>
+
+</div>
+</div>

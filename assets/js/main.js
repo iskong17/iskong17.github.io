@@ -1,13 +1,32 @@
 (function () {
   var root = document.documentElement;
 
-  // Theme toggle (dark is the default; the choice is remembered when storage works).
-  var toggle = document.querySelector('.theme-toggle');
-  if (toggle) {
+  // Theme toggle (light is the default; the choice is remembered when storage works).
+  document.querySelectorAll('.theme-toggle').forEach(function (toggle) {
     toggle.addEventListener('click', function () {
       var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
       root.setAttribute('data-theme', next);
       try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+  });
+
+  // Home sidebar: mark the section in view
+  var sideLinks = document.querySelectorAll('.home-side .side-nav a[href^="#"]');
+  if (sideLinks.length && 'IntersectionObserver' in window) {
+    var mark = function (id) {
+      sideLinks.forEach(function (a) { a.classList.toggle('is-active', a.getAttribute('href') === '#' + id); });
+    };
+    var seen = {};
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { seen[e.target.id] = e.isIntersecting; });
+      for (var k = 0; k < sideLinks.length; k++) {
+        var id = sideLinks[k].getAttribute('href').slice(1);
+        if (seen[id]) { mark(id); break; }
+      }
+    }, { rootMargin: '-20% 0px -60% 0px' });
+    sideLinks.forEach(function (a) {
+      var el = document.getElementById(a.getAttribute('href').slice(1));
+      if (el) io.observe(el);
     });
   }
 
