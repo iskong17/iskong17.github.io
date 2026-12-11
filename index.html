@@ -16,9 +16,6 @@ sidebar: true
           Hello! I am an Undergraduate Researcher in the <a href="https://sia.uos.ac.kr/home" target="_blank" rel="noopener">Speech &amp; Interactive AI Laboratory (SIA)</a> at <a href="https://www.uos.ac.kr/" target="_blank" rel="noopener">University of Seoul (UOS)</a>, advised by Prof. Heeseung Kim. I am also a senior undergraduate student at UOS, double-majoring in GeoInformatics and Artificial Intelligence (expected graduation: Aug. 2027). Previously, I worked as an Undergraduate Research Student in the <a href="https://siit.kaist.ac.kr/" target="_blank" rel="noopener">Statistical Inference and Information Theory Lab (SIIT)</a> at KAIST (advised by Prof. Junmo Kim) and the <a href="https://rcv.uos.ac.kr/" target="_blank" rel="noopener">Robotics and Computer Vision Lab (RCV)</a> at UOS (advised by Prof. Jiyoung Jung).
         </p>
         <p>
-          I am interested in making <b>AI systems trustworthy in real-world applications</b>. Toward this goal, I have explored <b>test-time adaptation (TTA)</b> for 3D point clouds and, most recently, automatic speech recognition (ASR), <b>hallucination mitigation</b> for audio-visual LLMs, and <b>adversarial defense</b> against adversarial attacks on 3D point clouds. My goal is to extend TTA to more diverse domains such as <b>medical/healthcare AI</b>, <b>physical AI</b>, and <b>industrial AI</b>.
-        </p>
-        <p>
           Outside the lab, I am a Formula 1 fan who follows <b>Max Verstappen</b> and <b>Oracle Red Bull Racing</b>, and I keep Formula 1 race reports on my <a href="{{ '/blog/#race' | relative_url }}">blog</a>.
         </p>
     </div>
@@ -130,8 +127,8 @@ sidebar: true
     {% include section-head.html title="Background" %}
     <div class="career-grid">
       <div>
-        <h3 class="sub-head">Research</h3>
-        <ol class="timeline">
+        <h3 class="sub-head bg-research">Research</h3>
+        <ol class="timeline bg-research">
           {%- for e in site.data.career.experience %}
           <li class="tl-item{% if e.current %} is-current{% endif %}">
             <div class="tl-period">{{ e.period }}{% if e.current %}<span class="tl-now">Current</span>{% endif %}</div>
@@ -142,8 +139,8 @@ sidebar: true
           {%- endfor %}
         </ol>
 
-        <h3 class="sub-head">Education</h3>
-        <ol class="timeline">
+        <h3 class="sub-head bg-edu">Education</h3>
+        <ol class="timeline bg-edu">
           {%- for e in site.data.career.education %}
           <li class="tl-item is-current">
             <div class="tl-period">{{ e.period }}</div>
@@ -154,8 +151,8 @@ sidebar: true
           {%- endfor %}
         </ol>
 
-        <h3 class="sub-head">Volunteer</h3>
-        <ol class="timeline">
+        <h3 class="sub-head bg-vol">Volunteer</h3>
+        <ol class="timeline bg-vol">
           {%- for e in site.data.career.volunteer %}
           <li class="tl-item{% if e.cert %} has-cert{% endif %}">
             <div class="tl-body">
@@ -174,8 +171,8 @@ sidebar: true
         </ol>
       </div>
       <div>
-        <h3 class="sub-head">Honors &amp; Awards</h3>
-        <ol class="awards">
+        <h3 class="sub-head bg-awards">Honors &amp; Awards</h3>
+        <ol class="awards bg-awards">
           {%- for a in site.data.career.awards %}
           <li>
             {%- if a.cert %}
@@ -191,8 +188,8 @@ sidebar: true
           {%- endfor %}
         </ol>
 
-        <h3 class="sub-head">Certifications</h3>
-        <ol class="awards certs">
+        <h3 class="sub-head bg-certs">Certifications</h3>
+        <ol class="awards certs bg-certs">
           {%- for c in site.data.career.certifications %}
           <li>
             {%- if c.cert %}

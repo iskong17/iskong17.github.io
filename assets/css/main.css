@@ -2104,3 +2104,33 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
   .direction .dir-row { opacity: 1; transform: none; transition: none; }
   .direction.is-live .dir-num::before { animation: none; }
 }
+
+/* ---------- Background and projects: one colour per group ---------- */
+.bg-research { --g: var(--navy); }
+.bg-edu { --g: var(--blue); }
+.bg-vol { --g: var(--teal); }
+.bg-awards { --g: var(--yellow-ink); }
+.bg-certs { --g: var(--purple); }
+.side-main .sub-head[class*="bg-"] { display: flex; align-items: center; gap: 8px; color: var(--g); }
+.side-main .sub-head[class*="bg-"]::before { content: ""; width: 14px; height: 3px; border-radius: 2px; background: var(--g); }
+.side-main .timeline[class*="bg-"]::before { background: color-mix(in srgb, var(--g) 35%, transparent); }
+.side-main .timeline[class*="bg-"] .tl-item::before { border-color: var(--g); }
+.side-main .timeline[class*="bg-"] .tl-item.is-current::before { background: var(--g); border-color: var(--g); }
+.side-main .timeline[class*="bg-"] .tl-org, .side-main .timeline[class*="bg-"] .tl-org a { color: var(--g); }
+.side-main .timeline[class*="bg-"] .tl-period { color: color-mix(in srgb, var(--g) 70%, var(--muted)); }
+.side-main .timeline[class*="bg-"] .tl-now { background: color-mix(in srgb, var(--g) 14%, transparent); color: var(--g); }
+.side-main .timeline[class*="bg-"] .tl-item li::marker { color: var(--g); }
+.side-main .awards[class*="bg-"] b { color: var(--g); }
+.side-main .awards[class*="bg-"] b em { color: var(--muted); }
+.side-main .awards[class*="bg-"] time { color: var(--g); font-weight: 500; }
+.side-main .awards[class*="bg-"] .award-icon { background: color-mix(in srgb, var(--g) 12%, transparent); color: var(--g); }
+.side-main .awards[class*="bg-"] li { border-bottom-color: color-mix(in srgb, var(--g) 12%, var(--line)); }
+
+.side-main .projects { --g: var(--red); }
+.side-main .project-card:nth-child(4n+1) { --g: var(--red); }
+.side-main .project-card:nth-child(4n+2) { --g: var(--blue); }
+.side-main .project-card:nth-child(4n+3) { --g: var(--teal); }
+.side-main .project-card:nth-child(4n+4) { --g: var(--purple); }
+.side-main .project-card h3 { color: var(--g); }
+.side-main .project-period { color: color-mix(in srgb, var(--g) 70%, var(--muted)); }
+.side-main .news-item time { color: var(--red); }
