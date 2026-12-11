@@ -29,38 +29,42 @@ sidebar: true
 <section class="section" id="direction">
   <div class="container">
     {% include section-head.html title="Research Direction" %}
-    <p class="direction-lead">Making AI systems trustworthy where they meet the real world, one source of failure at a time.</p>
+    <p class="direction-lead">I am interested in making <b>AI systems trustworthy in real-world applications</b>. A model that does well on its benchmark can still fail once it is deployed: an adversary can perturb its input, sensors and environments can shift the data it sees, and a multimodal model can describe things that are not there. My research takes on these failures one at a time, from <b>adversarial defense</b> for 3D point clouds, to <b>test-time adaptation (TTA)</b> for 3D point clouds and, most recently, automatic speech recognition, to <b>hallucination mitigation</b> for audio-visual LLMs. Next, I aim to extend TTA to more diverse domains such as medical/healthcare AI, physical AI, and industrial AI.</p>
     <ol class="direction">
       <li class="dir-row st-adv">
         <div class="dir-fig"><div class="pub-anim" data-anim="dir-adv" role="img" aria-label="Animation: a few shifted points flip a 3D classifier's label, and a defense moves them back"></div></div>
         <div class="dir-text">
-          <span class="dir-num">01 <i>RCV · 2025–26</i></span>
-          <h3>Adversarial Defense <em>3D point clouds</em></h3>
-          <p>A handful of deliberately shifted points can flip a 3D classifier's prediction. <a href="#pub-apc">APC</a> learns a lightweight counter-perturbation that moves attacked points back toward the clean surface before the classifier sees them.</p>
+          <span class="dir-num">01</span>
+          <h3>Adversarial Defense</h3>
+          <em class="dir-sub">3D point clouds</em>
+          <p>A few deliberately shifted points can flip a 3D classifier. <a href="#pub-apc">APC</a> learns a counter-perturbation that moves them back before recognition.</p>
         </div>
       </li>
       <li class="dir-row st-tta">
         <div class="dir-fig"><div class="pub-anim" data-anim="dir-tta" role="img" aria-label="Animation: test data drifts, a frozen model's accuracy falls and an adapting model recovers"></div></div>
         <div class="dir-text">
-          <span class="dir-num">02 <i>RCV · 2025–26</i></span>
-          <h3>Test-Time Adaptation <em>3D point clouds</em></h3>
-          <p>Attacks are only one threat a deployed model meets: sensor noise, occlusion and new environments shift the data too. I adapt pretrained 3D models on the unlabeled test data itself. <a href="#pub-mamvi">MAMVI</a> reaches one consensus over masked views and adapts with a single backward pass, and <a href="#pub-sator">SATOR</a> adapts with no backpropagation at all by routing each sample through its original or pruned tokens.</p>
+          <span class="dir-num">02</span>
+          <h3>Test-Time Adaptation</h3>
+          <em class="dir-sub">3D point clouds</em>
+          <p>Sensor noise and new environments shift the test data. <a href="#pub-mamvi">MAMVI</a> adapts from a masked multi-view consensus in one backward pass, and <a href="#pub-sator">SATOR</a> adapts with no backpropagation.</p>
         </div>
       </li>
       <li class="dir-row st-hal">
         <div class="dir-fig"><div class="pub-anim" data-anim="dir-hal" role="img" aria-label="Animation: a multimodal model names something that is not in the scene, then re-weights attention toward the evidence"></div></div>
         <div class="dir-text">
-          <span class="dir-num">03 <i>SIIT · SIA · 2026–</i></span>
-          <h3>Hallucination Mitigation <em>LVLMs &amp; audio-visual LLMs</em></h3>
-          <p>The same loss of reliability shows up in multimodal LLMs, which describe objects or sounds that are not there. I studied object hallucination and calibration in LVLMs at KAIST, and now work on audio-visual LLMs at SIA, where <a href="#pub-aeao">AEAO</a> sets question-adaptive attention budgets to curb cross-modal hallucinations.</p>
+          <span class="dir-num">03</span>
+          <h3>Hallucination Mitigation</h3>
+          <em class="dir-sub">LVLMs &amp; audio-visual LLMs</em>
+          <p>Multimodal LLMs describe objects and sounds that are not there. <a href="#pub-aeao">AEAO</a> sets question-adaptive attention budgets to curb cross-modal hallucinations.</p>
         </div>
       </li>
       <li class="dir-row st-next is-future">
         <div class="dir-fig"><div class="pub-anim" data-anim="dir-next" role="img" aria-label="Animation: speech, robot and medical data shift, and test-time adaptation follows them"></div></div>
         <div class="dir-text">
           <span class="dir-num">Next</span>
-          <h3>Test-Time Adaptation, Beyond Vision <em>ASR · physical AI · medical</em></h3>
-          <p>Adaptation should follow the model wherever its data shifts: speech recognition, where noise, accents and microphones change from one utterance to the next; physical AI, where robots meet scenes they were never trained on; and medical imaging, where scanners and hospitals differ.</p>
+          <h3>TTA, Beyond Vision</h3>
+          <em class="dir-sub">ASR · physical AI · medical</em>
+          <p>Taking adaptation wherever the data shifts: speech across noise and speakers, robots in unseen scenes, and medical images across scanners and hospitals.</p>
         </div>
       </li>
     </ol>
