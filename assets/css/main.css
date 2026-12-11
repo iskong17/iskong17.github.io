@@ -2134,3 +2134,9 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
 .side-main .project-card h3 { color: var(--g); }
 .side-main .project-period { color: color-mix(in srgb, var(--g) 70%, var(--muted)); }
 .side-main .news-item time { color: var(--red); }
+
+/* Sidebar: photo and identity centred in the column */
+.side-id { text-align: center; }
+.side-photo { display: block; margin: 0 auto; object-position: center 22%; }
+.side-role, .side-email { text-align: center; }
+.side-links { justify-content: center; }
