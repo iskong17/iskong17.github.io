@@ -1,5 +1,8 @@
 # Newest first. `text` may contain HTML.
 
+- date: "2026.12"
+  text: 'Our paper <a href="/sator/"><b>SATOR</b></a> will be presented as both an <b class="hl">Oral</b> and a <b>Poster</b> at <b>WACV 2027</b> in Orlando, USA!'
+
 - date: "2026.10"
   text: 'Our work on backpropagation-free 3D test-time adaptation, <a href="/sator/"><b>SATOR</b></a>, has been accepted to <b>WACV 2027</b>!'
 

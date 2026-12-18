@@ -2040,7 +2040,10 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
   --st-tta: var(--blue);
   --st-hal: var(--purple);
   --st-next: var(--teal);
+  --st-phys: var(--teal);
+  --st-agent: #ea580c;
 }
+[data-theme="dark"] { --st-agent: #fb923c; }
 
 /* Sidebar: photo in a livery ring, coloured link hovers */
 .side-photo { padding: 3px; background: conic-gradient(from 200deg, var(--red), var(--yellow) 30%, var(--navy) 62%, var(--red)); box-shadow: none; }
@@ -2067,21 +2070,23 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
 
 /* ---------- Research direction: four stages side by side, figure over text ---------- */
 .direction-lead { margin: 0 0 20px; font-size: 15px; line-height: 1.72; color: var(--text-2); }
-.direction { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; list-style: none; margin: 0; padding: 0; }
-.direction::before { content: ""; position: absolute; left: 8%; right: 8%; top: 62px; height: 2px; border-radius: 2px;
-  background: linear-gradient(90deg, var(--st-adv), var(--st-tta) 38%, var(--st-hal) 68%, var(--st-next)); opacity: .35; }
+.direction { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; list-style: none; margin: 0; padding: 0; }
+.direction::before { content: ""; position: absolute; left: 8%; right: 8%; top: 50px; height: 2px; border-radius: 2px;
+  background: linear-gradient(90deg, var(--st-adv), var(--st-tta) 30%, var(--st-hal) 55%, var(--st-phys) 78%, var(--st-agent)); opacity: .35; }
 .dir-row { --st: var(--red); position: relative; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .dir-row.st-adv { --st: var(--st-adv); }
 .dir-row.st-tta { --st: var(--st-tta); }
 .dir-row.st-hal { --st: var(--st-hal); }
 .dir-row.st-next { --st: var(--st-next); }
-.dir-row:not(:last-child)::after { content: "→"; position: absolute; right: -15px; top: 52px; z-index: 2; font-size: 14px; color: var(--st); }
+.dir-row.st-phys { --st: var(--st-phys); }
+.dir-row.st-agent { --st: var(--st-agent); }
+.dir-row:not(:last-child)::after { content: "→"; position: absolute; right: -14px; top: 40px; z-index: 2; font-size: 14px; color: var(--st); }
 .dir-fig { position: relative; z-index: 1; border-radius: 10px; overflow: hidden; background: var(--bg-2); border: 1px solid color-mix(in srgb, var(--st) 30%, var(--line)); box-shadow: 0 10px 24px -18px var(--st); }
 .dir-row.is-future .dir-fig { border-style: dashed; }
 .dir-text { padding: 0 2px; }
-.dir-text h3 { margin: 4px 0 0; font-size: 15.5px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: var(--text); }
+.dir-text h3 { margin: 4px 0 0; font-size: 15px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: var(--text); }
 .dir-sub { display: block; margin: 1px 0 6px; font-style: normal; font-size: 12.5px; font-weight: 500; color: var(--st); }
-.dir-text p { margin: 0; font-size: 13.5px; line-height: 1.62; color: var(--text-2); }
+.dir-text p { margin: 0; font-size: 13px; line-height: 1.6; color: var(--text-2); }
 .dir-text p a { color: var(--st); font-weight: 600; }
 .dir-num { display: inline-flex; align-items: center; gap: 7px; font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--st); }
 .dir-num::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--st); box-shadow: 0 0 0 3px color-mix(in srgb, var(--st) 20%, transparent); }
@@ -2092,10 +2097,12 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
 .direction.is-live .dir-row:nth-child(2) { transition-delay: .12s; }
 .direction.is-live .dir-row:nth-child(3) { transition-delay: .24s; }
 .direction.is-live .dir-row:nth-child(4) { transition-delay: .36s; }
-.direction.is-live .dir-num::before { animation: dir-beat 4.8s ease-in-out infinite; }
+.direction.is-live .dir-row:nth-child(5) { transition-delay: .48s; }
+.direction.is-live .dir-num::before { animation: dir-beat 6s ease-in-out infinite; }
 .direction.is-live .dir-row:nth-child(2) .dir-num::before { animation-delay: 1.2s; }
 .direction.is-live .dir-row:nth-child(3) .dir-num::before { animation-delay: 2.4s; }
 .direction.is-live .dir-row:nth-child(4) .dir-num::before { animation-delay: 3.6s; }
+.direction.is-live .dir-row:nth-child(5) .dir-num::before { animation-delay: 4.8s; }
 @keyframes dir-beat {
   0%, 30%, 100% { box-shadow: 0 0 0 3px color-mix(in srgb, var(--st) 20%, transparent); }
   12% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--st) 0%, transparent), 0 0 0 3px color-mix(in srgb, var(--st) 35%, transparent); }
@@ -2140,3 +2147,4 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
 .side-photo { display: block; margin: 0 auto; object-position: center 22%; }
 .side-role, .side-email { text-align: center; }
 .side-links { justify-content: center; }
+.pub-tags .badge-poster { background: color-mix(in srgb, var(--teal) 14%, transparent); color: var(--teal); }

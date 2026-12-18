@@ -26,7 +26,7 @@ sidebar: true
 <section class="section" id="direction">
   <div class="container">
     {% include section-head.html title="Research Direction" %}
-    <p class="direction-lead">I am interested in making <b>AI systems trustworthy in real-world applications</b>. A model that does well on its benchmark can still fail once it is deployed: an adversary can perturb its input, sensors and environments can shift the data it sees, and a multimodal model can describe things that are not there. My research takes on these failures one at a time, from <b>adversarial defense</b> for 3D point clouds, to <b>test-time adaptation (TTA)</b> for 3D point clouds and, most recently, automatic speech recognition, to <b>hallucination mitigation</b> for audio-visual LLMs. Next, I aim to extend TTA to more diverse domains such as medical/healthcare AI, physical AI, and industrial AI.</p>
+    <p class="direction-lead">I am interested in making <b>AI systems trustworthy in real-world applications</b>. A model that does well on its benchmark can still fail once it is deployed: an adversary can perturb its input, sensors and environments can shift the data it sees, and a multimodal model can describe things that are not there. My research takes on these failures one at a time, from <b>adversarial defense</b> for 3D point clouds, to <b>test-time adaptation (TTA)</b> for 3D point clouds and, most recently, automatic speech recognition, to <b>hallucination mitigation</b> for audio-visual LLMs. Next, I aim to extend TTA to <b>physical AI</b> and then to <b>AI agents</b>, and to other domains where data keeps shifting, such as medical/healthcare and industrial AI.</p>
     <ol class="direction">
       <li class="dir-row st-adv">
         <div class="dir-fig"><div class="pub-anim" data-anim="dir-adv" role="img" aria-label="Animation: a few shifted points flip a 3D classifier's label, and a defense moves them back"></div></div>
@@ -55,13 +55,22 @@ sidebar: true
           <p>Multimodal LLMs describe objects and sounds that are not there. <a href="#pub-aeao">AEAO</a> sets question-adaptive attention budgets to curb cross-modal hallucinations.</p>
         </div>
       </li>
-      <li class="dir-row st-next is-future">
-        <div class="dir-fig"><div class="pub-anim" data-anim="dir-next" role="img" aria-label="Animation: speech, robot and medical data shift, and test-time adaptation follows them"></div></div>
+      <li class="dir-row st-phys is-future">
+        <div class="dir-fig"><div class="pub-anim" data-anim="dir-phys" role="img" aria-label="Animation: a robot's scene shifts, its reach misses, and test-time adaptation lets it reach the object again"></div></div>
         <div class="dir-text">
           <span class="dir-num">Next</span>
-          <h3>TTA, Beyond Vision</h3>
-          <em class="dir-sub">ASR · physical AI · medical</em>
-          <p>Taking adaptation wherever the data shifts: speech across noise and speakers, robots in unseen scenes, and medical images across scanners and hospitals.</p>
+          <h3>Physical AI</h3>
+          <em class="dir-sub">robots · embodied models</em>
+          <p>Robots meet lighting, objects and scenes they were never trained on. Adapting perception and policy on the fly, from the robot's own unlabeled experience.</p>
+        </div>
+      </li>
+      <li class="dir-row st-agent is-future">
+        <div class="dir-fig"><div class="pub-anim" data-anim="dir-agent" role="img" aria-label="Animation: an AI agent's environment changes mid-task, a step fails, and test-time adaptation lets it finish"></div></div>
+        <div class="dir-text">
+          <span class="dir-num">Then</span>
+          <h3>Agent AI</h3>
+          <em class="dir-sub">LLM agents · tools</em>
+          <p>Agents act over many steps with tools, web pages and environments that keep changing. Letting them notice such shifts and adapt at test time.</p>
         </div>
       </li>
     </ol>
@@ -88,6 +97,7 @@ sidebar: true
           <div class="pub-tags">
             <span class="badge badge-venue">{{ p.venue_short }}</span>
             {%- if p.badges contains 'oral' %}<span class="badge badge-oral">Oral</span>{% endif %}
+            {%- if p.badges contains 'poster' %}<span class="badge badge-poster">Poster</span>{% endif %}
             {%- if p.badges contains 'first-author' %}<span class="badge badge-lead">1st Author</span>{% endif %}
           </div>
           <p class="pub-authors">{{ p.authors }}</p>
@@ -291,7 +301,7 @@ sidebar: true
 {%- for p in anims %}
 <script defer src="{{ '/assets/js/pub-anim/' | append: p.id | append: '.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 {%- endfor %}
-{%- assign dir_figs = "dir-adv,dir-tta,dir-hal,dir-next" | split: "," %}
+{%- assign dir_figs = "dir-adv,dir-tta,dir-hal,dir-phys,dir-agent" | split: "," %}
 {%- for d in dir_figs %}
 <script defer src="{{ '/assets/js/pub-anim/' | append: d | append: '.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 {%- endfor %}

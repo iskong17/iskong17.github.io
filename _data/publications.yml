@@ -1,6 +1,6 @@
 # Display order = list order: oldest first, papers under review last (as in the CV).
 # status: published | preprint
-# badges: first-author, oral
+# badges: first-author, oral, poster
 
 - id: apc
   title: "APC: Transferable and Efficient Adversarial Point Counterattack for Robust 3D Point Cloud Recognition"
@@ -40,13 +40,13 @@
   authors: "<b>Inseok Kong</b>, Geunyoung Jung, Jiyoung Jung"
   venue: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
   venue_short: "WACV 2027"
-  date: "Oct. 2026 · Accepted"
+  date: "Oct. 2026 · Accepted, Dec. 2026 · Oral & Poster"
   image: /images/sator.png
   anim: true
   anim_label: "Animation: a corrupted point cloud split into tokens, an adaptive threshold that prunes tokens, and routing to the lower-entropy prediction"
   status: published
   selected: true
-  badges: [first-author]
+  badges: [first-author, oral, poster]
   links:
     - { label: Paper, url: "https://arxiv.org/abs/2610.21367" }
     - { label: Project, url: "/sator/" }
