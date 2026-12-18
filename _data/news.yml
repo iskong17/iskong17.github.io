@@ -1,13 +1,13 @@
 # Newest first. `text` may contain HTML.
 
 - date: "2026.12"
-  text: 'Our paper <a href="/sator/"><b>SATOR</b></a> will be presented as both an <b class="hl">Oral</b> and a <b>Poster</b> at <b>WACV 2027</b> in Orlando, USA!'
+  text: 'Our paper <a href="/sator/"><b>SATOR</b></a> will be presented as both an <a href="https://wacv.thecvf.com/virtual/2027/oral/4845" target="_blank" rel="noopener"><b class="hl">Oral</b></a> and a <a href="https://wacv.thecvf.com/virtual/2027/poster/1845" target="_blank" rel="noopener"><b>Poster</b></a> at <b>WACV 2027</b> in Orlando, USA!'
 
 - date: "2026.10"
   text: 'Our work on backpropagation-free 3D test-time adaptation, <a href="/sator/"><b>SATOR</b></a>, has been accepted to <b>WACV 2027</b>!'
 
 - date: "2026.07"
-  text: 'Thrilled to announce that our paper, <a href="/mamvi/"><b>MAMVI</b></a>, will be presented as an <b class="hl">Oral Presentation</b> at <b>ICPR 2026</b> in Lyon, France!'
+  text: 'Thrilled to announce that our paper, <a href="/mamvi/"><b>MAMVI</b></a>, will be presented as an <a href="https://icpr2026.org/sessions/oral1E/" target="_blank" rel="noopener"><b class="hl">Oral Presentation</b></a> at <b>ICPR 2026</b> in Lyon, France!'
 
 - date: "2026.04"
   text: 'Our work on 3D test-time adaptation via masked multi-view point clouds, <a href="/mamvi/"><b>MAMVI</b></a>, has been accepted to <b>ICPR 2026</b>!'
