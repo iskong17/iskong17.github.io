@@ -2149,3 +2149,6 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
 .side-role, .side-email { text-align: center; }
 .side-links { justify-content: center; }
 .pub-tags .badge-poster { background: color-mix(in srgb, var(--teal) 14%, transparent); color: var(--teal); }
+
+/* Sidebar photo: square frame instead of a circle */
+.side-photo { border-radius: 10px; }
