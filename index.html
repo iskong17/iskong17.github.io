@@ -198,6 +198,17 @@ sidebar: true
           {%- endfor %}
         </ol>
 
+        <h3 class="sub-head bg-schol">Scholarships &amp; Grants</h3>
+        <ol class="awards bg-schol">
+          {%- for s in site.data.career.scholarships %}
+          <li>
+            <span class="award-icon">{% include icon.html name="book" %}</span>
+            <div><b>{{ s.title }}</b><span>{{ s.note }}</span></div>
+            <time>{{ s.date }}</time>
+          </li>
+          {%- endfor %}
+        </ol>
+
         <h3 class="sub-head bg-certs">Certifications</h3>
         <ol class="awards certs bg-certs">
           {%- for c in site.data.career.certifications %}

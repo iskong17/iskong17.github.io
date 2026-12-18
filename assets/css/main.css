@@ -2117,6 +2117,7 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
 .bg-edu { --g: var(--blue); }
 .bg-vol { --g: var(--teal); }
 .bg-awards { --g: var(--yellow-ink); }
+.bg-schol { --g: var(--red); }
 .bg-certs { --g: var(--purple); }
 .side-main .sub-head[class*="bg-"] { display: flex; align-items: center; gap: 8px; color: var(--g); }
 .side-main .sub-head[class*="bg-"]::before { content: ""; width: 14px; height: 3px; border-radius: 2px; background: var(--g); }
