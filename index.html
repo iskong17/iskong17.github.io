@@ -119,7 +119,7 @@ sidebar: true
           {%- if p.links.size > 0 %}
           <div class="pub-meta">
             {%- for l in p.links %}
-            <a href="{{ l.url | relative_url }}"{% if l.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a>
+            <a href="{{ l.url | relative_url }}"{% if l.url contains '://' or l.url contains '.pdf' %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a>
             {%- endfor %}
           </div>
           {%- endif %}

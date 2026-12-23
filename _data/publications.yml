@@ -16,7 +16,8 @@
   selected: false
   badges: []
   links:
-    - { label: Paper, url: "https://arxiv.org/abs/2604.15708" }
+    - { label: Paper, url: "/files/papers/APC_CVPRF2026.pdf" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2604.15708" }
     - { label: Code, url: "https://github.com/gyjung975/APC" }
 
 - id: mamvi
@@ -33,7 +34,8 @@
   selected: true
   badges: [first-author, oral]
   links:
-    - { label: Paper, url: "https://arxiv.org/abs/2606.12939" }
+    - { label: Paper, url: "/files/papers/MAMVI_ICPR2026.pdf" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2606.12939" }
     - { label: Project, url: "/mamvi/" }
     - { label: Code, url: "https://github.com/iskong17/MAMVI" }
 
@@ -51,7 +53,8 @@
   selected: true
   badges: [first-author, oral, poster]
   links:
-    - { label: Paper, url: "https://arxiv.org/abs/2610.21367" }
+    - { label: Paper, url: "/files/papers/SATOR_WACV2027.pdf" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2610.21367" }
     - { label: Project, url: "/sator/" }
     - { label: Code, url: "https://github.com/iskong17/SATOR" }
 
