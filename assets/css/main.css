@@ -2172,9 +2172,9 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
 .pub-topics { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 4px; }
 .pub-topics .topic { --tc: var(--text-2); font-family: var(--font-mono); font-size: 11px; font-weight: 600; line-height: 1; padding: 3px 6px; border-radius: 4px;
   color: var(--tc); border: 1px solid color-mix(in srgb, var(--tc) 40%, transparent); background: color-mix(in srgb, var(--tc) 7%, transparent); }
-.topic-3dv { --tc: var(--navy); }
-.topic-adv { --tc: var(--st-adv); }
-.topic-tta { --tc: var(--st-tta); }
-.topic-vlm { --tc: var(--teal); }
-.topic-avllm { --tc: var(--st-asr); }
-.topic-hallucination-mitigation { --tc: var(--st-hal); }
+.pub-topics .topic-3dv { --tc: var(--navy); }
+.pub-topics .topic-adv { --tc: var(--st-adv); }
+.pub-topics .topic-tta { --tc: var(--st-tta); }
+.pub-topics .topic-vlm { --tc: var(--teal); }
+.pub-topics .topic-avllm { --tc: var(--st-asr); }
+.pub-topics .topic-hallucination-mitigation { --tc: var(--st-hal); }
