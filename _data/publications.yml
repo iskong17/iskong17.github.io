@@ -3,6 +3,7 @@
 # badges: first-author, oral, poster
 
 - id: apc
+  topics: [3DV, ADV]
   title: "APC: Transferable and Efficient Adversarial Point Counterattack for Robust 3D Point Cloud Recognition"
   authors: "Geunyoung Jung, Soohong Kim, <b>Inseok Kong</b>, Jiyoung Jung"
   venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition Findings (CVPR Findings)"
@@ -19,6 +20,7 @@
     - { label: Code, url: "https://github.com/gyjung975/APC" }
 
 - id: mamvi
+  topics: [3DV, TTA]
   title: "MAMVI: 3D Test-Time Adaptation via Masked Multi-View Point Clouds"
   authors: "<b>Inseok Kong</b>, Geunyoung Jung, Jiyoung Jung"
   venue: "IEEE/IAPR International Conference on Pattern Recognition (ICPR)"
@@ -36,6 +38,7 @@
     - { label: Code, url: "https://github.com/iskong17/MAMVI" }
 
 - id: sator
+  topics: [3DV, TTA]
   title: "SATOR: Backpropagation-Free 3D Test-Time Adaptation via Sample-Adaptive Token Routing"
   authors: "<b>Inseok Kong</b>, Geunyoung Jung, Jiyoung Jung"
   venue: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
@@ -53,6 +56,7 @@
     - { label: Code, url: "https://github.com/iskong17/SATOR" }
 
 - id: vlm-tta
+  topics: [3DV, TTA, VLM]
   title: "Mitigating Feature Collapse for Test-Time Adaptation of 3D VLMs via Distribution-Guided Regularization"
   authors: "Geunyoung Jung, <b>Inseok Kong</b>, Jiyoung Jung"
   venue: "Under Review"
@@ -64,6 +68,7 @@
   links: []
 
 - id: continual-tta
+  topics: [3DV, TTA]
   title: "Class Topology Survives Corruption: Prior, Monitor, and Repair for 3D Continual Test-Time Adaptation"
   authors: "Geunyoung Jung, <b>Inseok Kong</b>, Jiyoung Jung"
   venue: "Under Review"
@@ -75,6 +80,7 @@
   links: []
 
 - id: aeao
+  topics: [AVLLM, Hallucination Mitigation]
   title: "AEAO: Question-Adaptive Attention Budgets for Mitigating Cross-Modal Hallucinations in Audio-Visual Large Language Models"
   authors: "<b>Inseok Kong</b>, Heeseung Kim"
   venue: "Under Review"

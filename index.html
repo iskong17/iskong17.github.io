@@ -102,6 +102,11 @@ sidebar: true
           {%- endif %}
         </div>
         <div class="pub-body">
+          {%- if p.topics %}
+          <div class="pub-topics">
+            {%- for t in p.topics %}<span class="topic topic-{{ t | slugify }}">{{ t }}</span>{% endfor %}
+          </div>
+          {%- endif %}
           <h3 class="pub-title">{{ p.title }}</h3>
           <div class="pub-tags">
             <span class="badge badge-venue">{{ p.venue_short }}</span>
