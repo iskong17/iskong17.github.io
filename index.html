@@ -55,6 +55,15 @@ sidebar: true
           <p>Multimodal LLMs describe objects and sounds that are not there. <a href="#pub-aeao">AEAO</a> sets question-adaptive attention budgets to curb cross-modal hallucinations.</p>
         </div>
       </li>
+      <li class="dir-row st-asr">
+        <div class="dir-fig"><div class="pub-anim" data-anim="dir-asr" role="img" aria-label="Animation: speech arrives under noise, an accent or reverb; a frozen recognizer mishears words and an adapting one gets them right"></div></div>
+        <div class="dir-text">
+          <span class="dir-num">04</span>
+          <h3>Test-Time Adaptation for ASR</h3>
+          <em class="dir-sub">automatic speech recognition</em>
+          <p>Speech recognizers meet new noise, accents and rooms after deployment. Adapting them on the fly from the unlabeled speech itself, carrying TTA from 3D point clouds to audio.</p>
+        </div>
+      </li>
       <li class="dir-row st-phys is-future">
         <div class="dir-fig"><div class="pub-anim" data-anim="dir-phys" role="img" aria-label="Animation: a robot's scene shifts, its reach misses, and test-time adaptation lets it reach the object again"></div></div>
         <div class="dir-text">
@@ -311,7 +320,7 @@ sidebar: true
 {%- for p in anims %}
 <script defer src="{{ '/assets/js/pub-anim/' | append: p.id | append: '.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 {%- endfor %}
-{%- assign dir_figs = "dir-adv,dir-tta,dir-hal,dir-phys,dir-agent" | split: "," %}
+{%- assign dir_figs = "dir-adv,dir-tta,dir-hal,dir-asr,dir-phys,dir-agent" | split: "," %}
 {%- for d in dir_figs %}
 <script defer src="{{ '/assets/js/pub-anim/' | append: d | append: '.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 {%- endfor %}

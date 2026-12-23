@@ -2042,8 +2042,9 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
   --st-next: var(--teal);
   --st-phys: var(--teal);
   --st-agent: #ea580c;
+  --st-asr: #db2777;
 }
-[data-theme="dark"] { --st-agent: #fb923c; }
+[data-theme="dark"] { --st-agent: #fb923c; --st-asr: #f472b6; }
 
 /* Sidebar: photo in a livery ring, coloured link hovers */
 .side-photo { padding: 3px; background: conic-gradient(from 200deg, var(--red), var(--yellow) 30%, var(--navy) 62%, var(--red)); box-shadow: none; }
@@ -2080,6 +2081,7 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
 .dir-row.st-next { --st: var(--st-next); }
 .dir-row.st-phys { --st: var(--st-phys); }
 .dir-row.st-agent { --st: var(--st-agent); }
+.dir-row.st-asr { --st: var(--st-asr); }
 .dir-row:not(:last-child)::after { content: "→"; position: absolute; right: -14px; top: 40px; z-index: 2; font-size: 14px; color: var(--st); }
 .dir-fig { position: relative; z-index: 1; border-radius: 10px; overflow: hidden; background: var(--bg-2); border: 1px solid color-mix(in srgb, var(--st) 30%, var(--line)); box-shadow: 0 10px 24px -18px var(--st); }
 .dir-row.is-future .dir-fig { border-style: dashed; }
@@ -2153,3 +2155,15 @@ a.sched-ev, .question-more, .series-link, .gallery-row a, .driver-card, .circuit
 /* Sidebar photo: square frame instead of a circle */
 .side-photo { border-radius: 10px; }
 .awards.bg-schol li { grid-template-columns: minmax(0, 1fr) auto; }
+
+/* Research direction: six stages in a 3 x 2 grid */
+.direction { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 22px; }
+.direction::before { display: none; }
+.dir-row { container-type: inline-size; }
+.dir-row:not(:last-child)::after { right: -18px; top: calc(31.3cqw - 10px); font-size: 15px; }
+.dir-row:nth-child(3n)::after { content: none; }
+.dir-text h3 { font-size: 16px; }
+.dir-text p { font-size: 13.5px; }
+.direction.is-live .dir-num::before { animation-duration: 7.2s; }
+.direction.is-live .dir-row:nth-child(6) { transition-delay: .6s; }
+.direction.is-live .dir-row:nth-child(6) .dir-num::before { animation-delay: 6s; }
